@@ -1,4 +1,3 @@
-/// Immutable domain entity representing a Zigma employee.
 class Employee {
   const Employee({
     required this.id,
@@ -20,7 +19,6 @@ class Employee {
   final String website;
   final EmployeeCompany company;
 
-  /// Returns up to two uppercase initials for avatar display.
   String get initials {
     final parts = name
         .trim()
@@ -59,7 +57,6 @@ class Employee {
       );
 }
 
-/// Physical address details for an [Employee].
 class EmployeeAddress {
   const EmployeeAddress({
     required this.street,
@@ -92,7 +89,6 @@ class EmployeeAddress {
   int get hashCode => Object.hash(street, suite, city, zipcode, geo);
 }
 
-/// Geographic coordinates for an [EmployeeAddress].
 class EmployeeGeo {
   const EmployeeGeo({
     required this.lat,
@@ -112,7 +108,6 @@ class EmployeeGeo {
   int get hashCode => Object.hash(lat, lng);
 }
 
-/// Company affiliation details for an [Employee].
 class EmployeeCompany {
   const EmployeeCompany({
     required this.name,

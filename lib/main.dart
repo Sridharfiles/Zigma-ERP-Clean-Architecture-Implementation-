@@ -17,7 +17,6 @@ void main() {
   runApp(ZigmaApp(getEmployees: getEmployees));
 }
 
-/// Root widget for the Zigma Employee Management System.
 class ZigmaApp extends StatefulWidget {
   const ZigmaApp({
     super.key,

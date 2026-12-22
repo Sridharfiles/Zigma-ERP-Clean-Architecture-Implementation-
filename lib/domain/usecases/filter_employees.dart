@@ -1,6 +1,5 @@
 import '../entities/employee.dart';
 
-/// Encapsulates search and filter criteria for the employee directory.
 class EmployeeFilterCriteria {
   const EmployeeFilterCriteria({
     this.query = '',
@@ -16,7 +15,6 @@ class EmployeeFilterCriteria {
       query.trim().isNotEmpty || companyName != null || city != null;
 }
 
-/// Pure domain use case that filters employees by text query, company, and city.
 class FilterEmployees {
   const FilterEmployees();
 

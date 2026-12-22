@@ -2,8 +2,6 @@ import '../../domain/entities/employee.dart';
 import '../../domain/repositories/employee_repository.dart';
 import '../datasources/employee_remote_data_source.dart';
 
-/// Repository implementation that maps remote DTOs into domain entities
-/// and caches the most recent employee directory in memory.
 class EmployeeRepositoryImpl implements EmployeeRepository {
   EmployeeRepositoryImpl({required this._remoteDataSource});
 

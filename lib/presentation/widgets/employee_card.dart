@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/theme/zigma_theme.dart';
 import '../../domain/entities/employee.dart';
 
-/// High-craft interactive card displaying summary details for an [Employee].
 class EmployeeCard extends StatefulWidget {
   const EmployeeCard({
     super.key,

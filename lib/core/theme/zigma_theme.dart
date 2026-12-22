@@ -1,7 +1,6 @@
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 
-/// Design tokens and Material 3 theme for the Zigma Employee Management System.
 abstract final class ZigmaTheme {
   static const Color primaryObsidian = Color(0xFF0B1120);
   static const Color primaryNavy = Color(0xFF0F172A);

@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/zigma_theme.dart';
 
-/// Executive KPI metrics bar shown on the Zigma employee directory homepage.
 class EmployeeStatsBar extends StatelessWidget {
   const EmployeeStatsBar({
     super.key,

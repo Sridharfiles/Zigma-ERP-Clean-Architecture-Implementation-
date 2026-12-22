@@ -5,7 +5,6 @@ import '../../domain/entities/employee.dart';
 import '../../domain/usecases/filter_employees.dart';
 import '../../domain/usecases/get_employees.dart';
 
-/// ViewModel managing the Zigma employee directory, search, and filter state.
 class EmployeeListViewModel extends ChangeNotifier {
   EmployeeListViewModel({
     required this._getEmployees,

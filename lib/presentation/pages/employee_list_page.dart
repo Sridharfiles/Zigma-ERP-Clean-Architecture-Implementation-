@@ -9,7 +9,6 @@ import '../widgets/employee_stats_bar.dart';
 import '../widgets/zigma_logo.dart';
 import 'employee_detail_page.dart';
 
-/// Executive homepage for the Zigma Employee Management System.
 class EmployeeListPage extends StatefulWidget {
   const EmployeeListPage({
     super.key,

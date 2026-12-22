@@ -5,7 +5,6 @@ import '../../core/theme/zigma_theme.dart';
 import '../../domain/entities/employee.dart';
 import '../widgets/zigma_logo.dart';
 
-/// Dedicated executive profile page listing full details for a selected [Employee].
 class EmployeeDetailPage extends StatelessWidget {
   const EmployeeDetailPage({
     super.key,

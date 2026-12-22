@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Circular Zigma company brand logo widget backed by `assets/image.png`.
 class ZigmaLogo extends StatelessWidget {
   const ZigmaLogo({
     super.key,

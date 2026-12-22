@@ -2,7 +2,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/zigma_theme.dart';
 
-/// Advanced search and filter console for the Zigma employee directory.
 class EmployeeFilterBar extends StatelessWidget {
   const EmployeeFilterBar({
     super.key,

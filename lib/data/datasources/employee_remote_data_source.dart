@@ -7,12 +7,10 @@ import '../../core/constants/api_constants.dart';
 import '../../core/error/exceptions.dart';
 import '../models/employee_model.dart';
 
-/// Contract for fetching raw employee data from the remote API.
 abstract interface class EmployeeRemoteDataSource {
   Future<List<EmployeeModel>> fetchEmployees();
 }
 
-/// HTTP implementation of [EmployeeRemoteDataSource] using [ApiConstants].
 class EmployeeRemoteDataSourceImpl implements EmployeeRemoteDataSource {
   EmployeeRemoteDataSourceImpl({required this._client});
 

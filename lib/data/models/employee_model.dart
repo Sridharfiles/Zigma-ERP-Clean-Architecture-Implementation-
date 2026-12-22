@@ -3,7 +3,6 @@ import 'dart:convert';
 import '../../core/error/exceptions.dart';
 import '../../domain/entities/employee.dart';
 
-/// Top-level JSON parser compatible with Flutter's `compute()` isolate API.
 List<EmployeeModel> parseEmployeesResponse(String responseBody) {
   final decoded = jsonDecode(responseBody);
   if (decoded is! List) {
@@ -15,7 +14,6 @@ List<EmployeeModel> parseEmployeesResponse(String responseBody) {
       .toList(growable: false);
 }
 
-/// Data-layer DTO representing the JSON payload from `/users`.
 class EmployeeModel {
   const EmployeeModel({
     required this.id,

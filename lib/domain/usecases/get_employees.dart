@@ -1,7 +1,6 @@
 import '../entities/employee.dart';
 import '../repositories/employee_repository.dart';
 
-/// Use case responsible for retrieving the list of Zigma employees.
 class GetEmployees {
   const GetEmployees(this._repository);
 
